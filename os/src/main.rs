@@ -10,6 +10,7 @@ mod trap;
 mod loader;
 mod config;
 mod task;
+mod timer;
 
 use core::arch::global_asm;
 
